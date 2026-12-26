@@ -1,0 +1,14 @@
+ONLINE DI GITHUB PAGES + DOMAIN .my.id
+1. Ganti "namadomain.my.id" dengan domain asli di index.html, robots.txt, sitemap.xml.
+2. Buat repository Public di GitHub, upload semua ISI zip ini (index.html harus di folder paling luar).
+3. Settings > Pages > Source: Deploy from a branch > main > / (root) > Save.
+4. Settings > Pages > Custom domain: isi domain Anda > Save (GitHub membuat file CNAME sendiri).
+5. Di pengelola DNS domain, tambahkan:
+   A      @     185.199.108.153
+   A      @     185.199.109.153
+   A      @     185.199.110.153
+   A      @     185.199.111.153
+   CNAME  www   bayusatriamaulana021-tech.github.io
+6. Tunggu DNS aktif (bisa sampai 24 jam), lalu centang Enforce HTTPS.
+7. Google Search Console: verifikasi domain, kirim sitemap.xml, lalu Minta Pengindeksan.
+8. Daftarkan warung di Google Business Profile.

@@ -1,5 +1,5 @@
 ONLINE DI GITHUB PAGES + DOMAIN .my.id
-1. Ganti "namadomain.my.id" dengan domain asli di index.html, robots.txt, sitemap.xml.
+1. Domain sudah diisi: monggomampir.my.id. Saat upload ulang, timpa file lama.
 2. Buat repository Public di GitHub, upload semua ISI zip ini (index.html harus di folder paling luar).
 3. Settings > Pages > Source: Deploy from a branch > main > / (root) > Save.
 4. Settings > Pages > Custom domain: isi domain Anda > Save (GitHub membuat file CNAME sendiri).

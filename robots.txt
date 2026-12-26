@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://namadomain.my.id/sitemap.xml
+Sitemap: https://monggomampir.my.id/sitemap.xml
